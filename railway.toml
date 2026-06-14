@@ -1,0 +1,21 @@
+# ============================================
+# Xeno CRM — Railway Configuration
+# ============================================
+# This project is a monorepo with 4 services.
+# Each service needs its own Railway service pointing to its subdirectory.
+#
+# Services:
+#   1. backend/     -> Spring Boot (Java 17)
+#   2. ai-service/  -> Python FastAPI
+#   3. channel-service/ -> Python FastAPI
+#   4. frontend/    -> React (Vite + Nginx)
+#
+# Database:
+#   - Add a PostgreSQL plugin in Railway
+#   - Railway auto-sets DATABASE_URL for the backend
+#
+# See .env.example for all environment variables needed.
+
+[build]
+# Railway will use the Dockerfile in each service directory.
+# Set the "Root Directory" in Railway dashboard for each service.

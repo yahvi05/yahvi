@@ -1,0 +1,26 @@
+.git
+.github
+.vscode
+.idea
+*.md
+*.docx
+*.pdf
+*.xlsx
+
+# Backend
+backend/target/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment
+.env
+.env.*
+!.env.example

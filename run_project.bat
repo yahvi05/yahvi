@@ -1,0 +1,16 @@
+@echo off
+echo Starting Xeno CRM Project...
+
+echo Starting AI Service...
+start "AI Service" cmd /k "cd ai-service && pip install -r requirements.txt && python main.py"
+
+echo Starting Channel Service...
+start "Channel Service" cmd /k "cd channel-service && pip install -r requirements.txt && python main.py"
+
+echo Starting Backend...
+start "Backend Service" cmd /k "cd backend && mvn spring-boot:run"
+
+echo Starting Frontend...
+start "Frontend Service" cmd /k "cd frontend && npm install && npm run dev"
+
+echo All services are starting up in separate windows.
